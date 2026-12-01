@@ -1,0 +1,9 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /youyouShop/
+RewriteRule ^product/([^/]+)$ product/index.php?slug=$1 [B,L,QSA]
+RewriteRule ^category/([^/]+)$ category/index.php?slug=$1 [B,L,QSA]
+RewriteRule ^admin/logout$ admin/login.php?logout=1 [L,QSA]
+RewriteRule ^admin$ admin/index.php [L]
+RewriteRule ^checkout$ checkout.php [L]
+RewriteRule ^order-success$ order-success.php [L]
