@@ -20,9 +20,7 @@ window.YouyouOrderList = {
     },
 };
 
-function doSomething() {
-    console.log("Hello World");
-}
+
 
 function updateOrderCount() {
     document.querySelectorAll('[data-cart-count]').forEach((counter) => {
